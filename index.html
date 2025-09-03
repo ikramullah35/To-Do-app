@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>Nice Todo App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+   
+  <main class="app" aria-labelledby="app-title">
+    <div class="header">
+      <div class="logo">TD</div>
+      <div>
+        <h1 id="app-title">My To-Do App</h1>
+        <p class="lead">Add tasks, check them off — stays saved in your browser.</p>
+      </div>
+    </div>
+
+    <div class="input-row" role="region" aria-label="Add todo">
+      <input id="task-input" type="text" placeholder="What do you want to do?" aria-label="New task" />
+      <button id="add-btn" aria-label="Add task">Add task</button>
+    </div>
+
+    <div class="controls">
+      <div class="filters" role="tablist" aria-label="Filter tasks">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <div style="display:flex;gap:12px;align-items:center;">
+        <div class="counter" id="items-left">0 items</div>
+        <button id="clear-completed" class="btn-icon" title="Clear completed">Clear completed</button>
+      </div>
+    </div>
+
+    <ul class="todo-list" id="todo-list" aria-live="polite"></ul>
+
+    <p class="small" style="margin-top:12px">Tip: double-click a task to edit it. Press Enter to save edit, Esc to cancel.</p>
+  </main>
+
+<script src="index.js"></script>
+    
+</body>
+</html>
